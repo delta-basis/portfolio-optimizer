@@ -1,0 +1,67 @@
+# Portfolio Optimizer
+
+This project simulates and visualizes **portfolio optimization** for a set of stocks.  
+It calculates returns, volatility, and Sharpe ratios for thousands of random portfolios, plots the **efficient frontier**, highlights the **Max Sharpe Ratio** and **Minimum Volatility** portfolios, and displays their optimal weights.
+
+---
+
+## Features
+
+- Fetches historical stock data using `yfinance`  
+- Simulates thousands of random portfolios with different weight combinations  
+- Calculates **expected return**, **volatility**, and **Sharpe ratio** for each portfolio  
+- Identifies **optimal portfolios**:  
+  - **Max Sharpe Ratio**: highest risk-adjusted return  
+  - **Min Volatility**: lowest risk  
+- Plots the **efficient frontier** with:  
+  - All simulated portfolios  
+  - Individual stocks labeled  
+  - Optimal portfolios highlighted  
+
+---
+
+## Requirements
+
+- Python 3.8+  
+- Libraries:  
+  ```bash
+  pip install numpy pandas matplotlib yfinance
+How to Run
+Clone or download the repository.
+
+Ensure main.py and optimizer.py are in the same folder.
+
+Open a terminal and run:
+
+python main.py
+The script will:
+
+Fetch historical stock data (default 2018–2025)
+
+Simulate portfolios
+
+Plot the efficient frontier
+
+Print the weights of the Max Sharpe and Minimum Volatility portfolios
+
+Customization
+Change the stocks by editing the TICKERS list in main.py.
+
+Change the date range with START_DATE and END_DATE.
+
+Adjust the number of portfolios simulated with NUM_PORTFOLIOS.
+
+Modify the risk-free rate with RISK_FREE_RATE.
+
+Example Output
+Max Sharpe Ratio Portfolio:
+AAPL: 20.00%
+AMZN: 30.00%
+META: 50.00%
+
+Minimum Volatility Portfolio:
+AAPL: 40.00%
+AMZN: 20.00%
+META: 40.00%
+The plot will show the efficient frontier, individual stocks (black X), Max Sharpe portfolio (red star), and Min Volatility portfolio (blue star).
+
